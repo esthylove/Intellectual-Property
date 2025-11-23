@@ -554,7 +554,6 @@
         (ok true)
     )
 )
-
 ;; Update IP metadata
 (define-public (update-ip-metadata 
     (ip-id uint) 
