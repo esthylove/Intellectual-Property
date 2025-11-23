@@ -110,7 +110,6 @@
         granted-by: principal
     }
 )
-
 ;; Dispute Records
 (define-map disputes
     { dispute-id: uint, ip-id: uint }
