@@ -407,7 +407,6 @@
         (ok true)
     )
 )
-
 ;; Transfer IP ownership
 (define-public (transfer-ip-ownership (ip-id uint) (new-owner principal) (current-timestamp uint))
     (let
