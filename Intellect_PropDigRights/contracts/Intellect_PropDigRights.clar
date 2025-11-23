@@ -59,7 +59,6 @@
         terms-hash: (buff 32)
     }
 )
-
 ;; IP Marketplace - For Sale Listings
 (define-map marketplace-listings
     { ip-id: uint }
