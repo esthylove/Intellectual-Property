@@ -367,7 +367,6 @@
         (ok new-license-id)
     )
 )
-
 ;; List IP for sale on marketplace
 (define-public (list-ip-for-sale (ip-id uint) (price uint) (current-timestamp uint))
     (let
