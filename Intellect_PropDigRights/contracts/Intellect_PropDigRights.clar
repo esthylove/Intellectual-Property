@@ -286,7 +286,6 @@
         (ok new-license-id)
     )
 )
-
 ;; Purchase a license with STX payment
 (define-public (purchase-license
     (ip-id uint)
