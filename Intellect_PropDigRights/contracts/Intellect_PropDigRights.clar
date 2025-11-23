@@ -237,7 +237,6 @@
         (ok new-ip-id)
     )
 )
-
 ;; Create a license for IP usage
 (define-public (create-license
     (ip-id uint)
