@@ -484,7 +484,6 @@
         (ok true)
     )
 )
-
 ;; Revoke a license
 (define-public (revoke-license (license-id uint))
     (let
