@@ -192,7 +192,6 @@
 )
 
 ;; Public functions
-
 ;; Register new intellectual property
 (define-public (register-ip
     (title (string-ascii 200))
